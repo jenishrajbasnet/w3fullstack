@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "493e",
+      "title": "titanic",
+      "genre": "horror",
+      "year": 2102
+    },
+    {
+      "id": "dd5e",
+      "title": "asdawd",
+      "genre": "wewewe",
+      "year": 2000
+    }
+  ]
+}
